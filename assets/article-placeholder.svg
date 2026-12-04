@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="AF Gym article illustration">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#2c1b3b"/><stop offset="1" stop-color="#15121e"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="526" cy="78" r="135" fill="#9333ea" opacity=".15"/>
+  <circle cx="124" cy="300" r="130" fill="#9333ea" opacity=".13"/>
+  <g fill="none" stroke="#b477f8" stroke-width="16" stroke-linecap="round"><path d="M184 182h272M183 157v51M213 141v82M427 141v82M457 157v51"/></g>
+  <text x="320" y="300" fill="#ede2ff" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="bold" letter-spacing="6">AF GYM</text>
+</svg>

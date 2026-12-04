@@ -1,0 +1,41 @@
+# Machine-specific database config and secrets
+/db.php
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Database dumps and backups (only sanitized reference SQL scripts are versioned)
+*.sql
+!/database/install_fresh.sql
+!/database/support_upgrade.sql
+!/database/verify_schema_readonly.sql
+*.sql.gz
+*.bak
+*.backup
+*.zip
+*.7z
+
+# Uploaded user content; keep upload-directory access restrictions
+/uploads/articles/*
+!/uploads/articles/.htaccess
+!/uploads/articles/.gitkeep
+!/uploads/articles/index.html
+/uploads/trainer_profiles/*
+!/uploads/trainer_profiles/.htaccess
+!/uploads/trainer_profiles/.gitkeep
+!/uploads/trainer_profiles/index.html
+
+# Runtime / local and dev-only artifacts
+*.log
+*.tmp
+*.cache
+/LOCAL_TEST_ACCOUNTS.md
+/README_INSTALL_CN.md
+/vendor/
+/node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
